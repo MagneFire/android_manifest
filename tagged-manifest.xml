@@ -4,21 +4,24 @@
   <remote fetch="https://android.googlesource.com/" name="aosp" review="https://android-review.googlesource.com/"/>
   <remote fetch="https://github.com/mer-hybris" name="hybris"/>
   <remote fetch="https://github.com/relan/" name="relan"/>
-  <remote fetch="https://github.com/sonyxperiadev/" name="sony"/>
+  <remote fetch="https://github.com/MagneFire/" name="MagneFire"/>
+  <!-- <remote fetch="https://github.com/sonyxperiadev/" name="sony"/> -->
   
   <default remote="aosp" revision="refs/tags/android-9.0.0_r46" sync-j="24"/>
+
+  <project groups="device" name="android_device_asteroid_g8909" path="device/asteroid/g8909" remote="MagneFire" revision="08c90fca0a22f7b49d00c95543f5f9f644092606" upstream="master"/>
   
-  <project groups="device" name="NXPNFCC_FW" path="vendor/nxp/NXPNFCC_FW" remote="NXP" revision="5b8dfb72c18d64dec25eb5aab4e886160e435fee" upstream="master"/>
+  <!-- <project groups="device" name="NXPNFCC_FW" path="vendor/nxp/NXPNFCC_FW" remote="NXP" revision="5b8dfb72c18d64dec25eb5aab4e886160e435fee" upstream="master"/>
   <project groups="device" name="QcRilAm" path="vendor/oss/qcrilam" remote="sony" revision="b8a8935fe81671731dcc2672700a2bb67851ed82" upstream="master"/>
   <project groups="device" name="camera" path="vendor/qcom/opensource/camera" remote="sony" revision="f1ea9841ab16c0efb174810921cf52f787f6000f" upstream="aosp/LA.UM.6.4.r1"/>
   <project groups="device" name="device-sony-akari" path="device/sony/akari" remote="sony" revision="0ce42474be3326b0445d63f0d5182f7d13cc3290" upstream="p-mr1"/>
   <project groups="device" name="device-sony-akatsuki" path="device/sony/akatsuki" remote="sony" revision="3c418cfc58d3508310dc4ec5d24f383321b50db0" upstream="p-mr1"/>
   <project groups="device" name="device-sony-apollo" path="device/sony/apollo" remote="sony" revision="0adcfd08324e4de25bffaf7482c36d7b6e085124" upstream="p-mr1"/>
   <project groups="device" name="device-sony-blanc" path="device/sony/blanc" remote="sony" revision="702e94a143bfbc1938c3131adc64edc25b8832b7" upstream="p-mr1"/>
-  <project groups="device" name="device-sony-common" path="device/sony/common" remote="sony" revision="8eb77ae294cada4fe89d865443e36c7e96bf86dd" upstream="p-mr1">
-    <linkfile dest="hardware/qcom/sdm845/Android.mk" src="misc/no-op/Android.mk"/>
-  </project>
-  <project groups="device" name="device-sony-common-headers" path="kernel/sony/msm-4.9/common-headers" remote="sony" revision="b9d38a526736f471a439e2cb1530e6fffe7d3494" upstream="aosp/LE.UM.2.3.2.r1.4"/>
+  <project groups="device" name="device-sony-common" path="device/sony/common" remote="sony" revision="8eb77ae294cada4fe89d865443e36c7e96bf86dd" upstream="p-mr1"> -->
+    <!-- <linkfile dest="hardware/qcom/sdm845/Android.mk" src="misc/no-op/Android.mk"/>
+  </project> -->
+  <!-- <project groups="device" name="device-sony-common-headers" path="kernel/sony/msm-4.9/common-headers" remote="sony" revision="b9d38a526736f471a439e2cb1530e6fffe7d3494" upstream="aosp/LE.UM.2.3.2.r1.4"/>
   <project groups="device" name="device-sony-discovery" path="device/sony/discovery" remote="sony" revision="48330ec597467b5f05714eb6f82f67416ecb7e93" upstream="p-mr1"/>
   <project groups="device" name="device-sony-dora" path="device/sony/dora" remote="sony" revision="e2295bf2ff3a75f8853849bc1109162ce80ab890" upstream="p-mr1"/>
   <project groups="device" name="device-sony-ganges" path="device/sony/ganges" remote="sony" revision="095f251d648a55406147ea91373b7ecbd19dc7de" upstream="p-mr1"/>
@@ -38,8 +41,8 @@
   <project groups="device" name="device-sony-tama" path="device/sony/tama" remote="sony" revision="e076cb83a993bee3ab1f37db271672929d8395eb" upstream="p-mr1"/>
   <project groups="device" name="device-sony-tone" path="device/sony/tone" remote="sony" revision="6a5bafbb2a603d0933dc91a30f38d0c2cf37124d" upstream="p-mr1"/>
   <project groups="device" name="device-sony-voyager" path="device/sony/voyager" remote="sony" revision="18435aa29889e8d4a4fe16888c3c2eb987bcbe0f" upstream="p-mr1"/>
-  <project groups="device" name="device-sony-yoshino" path="device/sony/yoshino" remote="sony" revision="c83cea90b31a22d616f97470fe1a76f8b336f1d3" upstream="p-mr1"/>
-  <project groups="pdk-cw-fs,pdk" name="device/common" revision="40113d035473d35c56cf62e9801ddaed8d7c16ac" upstream="refs/tags/android-9.0.0_r46"/>
+  <project groups="device" name="device-sony-yoshino" path="device/sony/yoshino" remote="sony" revision="c83cea90b31a22d616f97470fe1a76f8b336f1d3" upstream="p-mr1"/> -->
+  <!-- <project groups="pdk-cw-fs,pdk" name="device/common" revision="40113d035473d35c56cf62e9801ddaed8d7c16ac" upstream="refs/tags/android-9.0.0_r46"/>
   <project groups="pdk" name="device/generic/goldfish" revision="eabd93d25de5a95d6544822d62af6744176fd5e6" upstream="refs/tags/android-9.0.0_r46"/>
   <project groups="device,broadcom_pdk,generic_fs,pdk" name="device/google/atv" revision="30362305d450145e435b07642cdb3b9d42a1b461" upstream="refs/tags/android-9.0.0_r46"/>
   <project groups="device,marlin,pdk" name="device/google/contexthub" revision="e37bcfce975a2243f7ed4328d703642a48d70819" upstream="refs/tags/android-9.0.0_r46"/>
@@ -51,10 +54,10 @@
   <project groups="pdk" name="device/sample" revision="64f95592f3bc922952396445d7dbc7acebdefd96" upstream="refs/tags/android-9.0.0_r46"/>
   <project groups="device" name="exfat" path="vendor/external/exfat" remote="relan" revision="68ba243d5d15854bebe61514217bcff2345d3614"/>
   <project groups="device" name="hardware-qcom-display" path="hardware/qcom/display/sde" remote="sony" revision="57ec8c75b7e41b14c151476cdb11d1910a043e6b" upstream="aosp/LA.UM.7.3.r1"/>
-  <project groups="device" name="hardware-qcom-wlan" path="vendor/qcom/opensource/wlan" remote="sony" revision="6351125ec900f421276213a2a0d336cfc6268042" upstream="master"/>
+  <project groups="device" name="hardware-qcom-wlan" path="vendor/qcom/opensource/wlan" remote="sony" revision="6351125ec900f421276213a2a0d336cfc6268042" upstream="master"/> -->
   <project groups="vts,pdk" name="kernel/configs" revision="f65b344e69ebe936d3148cfb56d446e35e4dce17" upstream="refs/tags/android-9.0.0_r46"/>
-  <project groups="device" name="macaddrsetup" path="vendor/oss/macaddrsetup" remote="sony" revision="d875174a2b1662d309bbaba7060f7d51cb39aba2" upstream="master"/>
-  <project groups="device" name="packages_apps_ExtendedSettings" path="packages/apps/ExtendedSettings" remote="sony" revision="58a6df78c6c477c7d8f710aa83289dc152f49bb4" upstream="p-mr1"/>
+  <!-- <project groups="device" name="macaddrsetup" path="vendor/oss/macaddrsetup" remote="sony" revision="d875174a2b1662d309bbaba7060f7d51cb39aba2" upstream="master"/>
+  <project groups="device" name="packages_apps_ExtendedSettings" path="packages/apps/ExtendedSettings" remote="sony" revision="58a6df78c6c477c7d8f710aa83289dc152f49bb4" upstream="p-mr1"/> -->
   <project groups="pdk" name="platform/art" path="art" revision="c69fda3b92bfb926b16f73efa6cf80bc91ab5847" upstream="refs/tags/android-9.0.0_r46"/>
   <project groups="pdk" name="platform/bionic" path="bionic" revision="dad73ef232034dd0f4f46bda90c74e8727d840cc" upstream="refs/tags/android-9.0.0_r46"/>
   <project groups="pdk" name="platform/bootable/recovery" path="bootable/recovery" revision="bd8ed91d04de07e5e1d8ec391e27279137713804" upstream="refs/tags/android-9.0.0_r46"/>
@@ -678,12 +681,12 @@
   <project groups="device" name="repo_update" path="vendor/oss/repo_update" remote="sony" revision="e627863a1362d49422092aef9bddd04b7c19f6fc" upstream="android-9.0.0_r46">
     <linkfile dest="repo_update.sh" src="repo_update.sh"/>
   </project>
-  <project groups="device" name="thermanager" path="vendor/oss/thermanager" remote="sony" revision="87297db29b81ae9dedb386f75db8457e871a5a59" upstream="master"/>
-  <project groups="device" name="timekeep" path="vendor/oss/timekeep" remote="sony" revision="9377c4aa8a84a0bb8be657785b2b7fe9423c957d" upstream="master"/>
+  <!-- <project groups="device" name="thermanager" path="vendor/oss/thermanager" remote="sony" revision="87297db29b81ae9dedb386f75db8457e871a5a59" upstream="master"/>
+  <project groups="device" name="timekeep" path="vendor/oss/timekeep" remote="sony" revision="9377c4aa8a84a0bb8be657785b2b7fe9423c957d" upstream="master"/> -->
   <project name="toolchain/benchmark" revision="ce43588700ff84f20b6bf6a513d8932f693e33dd" upstream="refs/tags/android-9.0.0_r46"/>
   <project groups="pdk" name="toolchain/binutils" revision="15d7fe529a4fc80dcbb21306e55cb55f7ec1cf4a" upstream="refs/tags/android-9.0.0_r46"/>
   <project groups="pdk" name="toolchain/pgo-profiles" revision="24bd8873cfbddd16a8fb4c485c6ffa3406a33489" upstream="refs/tags/android-9.0.0_r46"/>
-  <project groups="device" name="transpower" path="vendor/oss/transpower" remote="sony" revision="cc3e2308b22425e2b92cc9970fe6bc6975cfa61d" upstream="master"/>
+  <!-- <project groups="device" name="transpower" path="vendor/oss/transpower" remote="sony" revision="cc3e2308b22425e2b92cc9970fe6bc6975cfa61d" upstream="master"/>
   <project groups="device" name="vendor-broadcom-bt-fm" path="vendor/broadcom/bt-fm" remote="sony" revision="2da2991694277c0e29782fbadffe69027adeb09a" upstream="master"/>
   <project groups="device" name="vendor-broadcom-wlan" path="vendor/broadcom/wlan" remote="sony" revision="886f908cd0c045f7e8bda2af7dd22067d5e82d70" upstream="master"/>
   <project groups="device" name="vendor-nxp" path="vendor/nxp/" remote="sony" revision="b1e4fc83b8b9fb16db08d3df2af02a4ac3d8ad27" upstream="master"/>
@@ -697,7 +700,7 @@
   <project groups="device" name="vendor-sony-oss-cash" path="vendor/oss/cash" remote="sony" revision="b47a64eaa434ab3121720df01f7be40222cd2ea9" upstream="master"/>
   <project groups="device" name="vendor-sony-oss-fingerprint" path="vendor/oss/fingerprint" remote="sony" revision="ab0d04393c95bb1436f61a65b5a8f9829bd5ad68" upstream="master"/>
   <project groups="device" name="vendor-sony-oss-projection" path="vendor/oss/projection" remote="sony" revision="ea763867a7fa1b859d310d08fac4fd4763f0b39a" upstream="master"/>
-  <project groups="device" name="vendor-sony-oss-simdetect" path="vendor/oss/simdetect" remote="sony" revision="743c35040a50043c96c7628cece489da24974729" upstream="master"/>
+  <project groups="device" name="vendor-sony-oss-simdetect" path="vendor/oss/simdetect" remote="sony" revision="743c35040a50043c96c7628cece489da24974729" upstream="master"/> -->
 
   <project name="droid-src-sony-ganges-pie" path="rpm" remote="hybris" revision="43d10850e2c2c26c26ee2d24a9eb224f53c2bc9f" upstream="master"/>
 
